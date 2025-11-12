@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimal Gradient Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="container">
+        <div class="preview">
+        </div>
+        <aside class="controls">
+            <header>
+                <h1>Gradient Generator</h1>
+            </header>
+            <section class="control-group" aria-labelledby="config-heading">
+                <h2 id="config-heading">Configuration</h2>
+                <div class="color-controls">
+                    <div class="color-input-group">
+                        <label for="color1" class="sr-only">Color 1</label>
+                        <input type="color" id="color1" value="#84fab0" title="Color 1" aria-label="Color 1">
+                        <span id="color1-hex">#84fab0</span>
+                    </div>
+                    <div class="color-input-group">
+                        <label for="color2" class="sr-only">Color 2</label>
+                        <input type="color" id="color2" value="#8fd3f4" title="Color 2" aria-label="Color 2">
+                        <span id="color2-hex">#8fd3f4</span>
+                    </div>
+                    <div class="color-input-group">
+                        <label for="color3" class="sr-only">Color 3</label>
+                        <input type="color" id="color3" value="#a18cd1" title="Color 3" aria-label="Color 3">
+                        <span id="color3-hex">#a18cd1</span>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <label for="angle-value">Angle</label>
+                    <input type="range" id="angle" min="0" max="360" value="90">
+                    <input type="number" id="angle-value" min="0" max="360" value="90">
+                </div>
+            </section>
+            <section class="control-group" aria-labelledby="options-heading">
+                <h2 id="options-heading">Options</h2>
+                <div class="gradient-type-controls">
+                    <button id="linear">Linear</button>
+                    <button id="radial">Radial</button>
+                </div>
+                <div class="button-controls">
+                    <button id="random" class="action-btn">Randomize</button>
+                    <button id="copy" class="action-btn">Copy CSS</button>
+                    <button id="save" class="action-btn">Save</button>
+                </div>
+            </section>
+            <section class="preset-controls" aria-labelledby="presets-heading">
+                <h2 id="presets-heading">Presets</h2>
+                <div class="presets"></div>
+            </section>
+            <section class="saved-controls" aria-labelledby="saved-heading">
+                <h2 id="saved-heading">Saved</h2>
+                <div class="saved"></div>
+            </section>
+        </aside>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
